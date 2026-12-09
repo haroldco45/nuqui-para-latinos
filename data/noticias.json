@@ -1,5 +1,83 @@
 {
-  "revisado": null,
-  "actualizado": null,
-  "noticias": []
+  "revisado": "2026-12-09T18:05:42.981Z",
+  "actualizado": "2026-12-09T18:05:42.981Z",
+  "noticias": [
+    {
+      "titulo": "Más de 1.100 atenciones médicas llevó la Fuerza Aeroespacial Colombiana a comunidad de Nuquí - Chocó",
+      "medio": "La Prensa Oriente",
+      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSThEN1UxeUxXc2pxbTVwUEJyY0UyZmloTVFMRkZtQ001UjMtRWVjR01BVVlSWDJWQ0MwV3hwUGgybHlCS3czOThfUHRtdzh3cU9ia3l5ZWpqNjFuNGZ2MWFTcmctdzZyRmw3eUQwTDZvUzdKZWJ6RHNvQUxhaW1acnVTX21OOWdFWlAxWmszdkMxZkR0TjV2OEtPQVFyM1ctMm9DdXVVM0JRc0llS050UjVmcURTakZXOEFCMGotUE5vS2lHMUtJOTJKQkk0bGVs?oc=5",
+      "fecha": "2026-12-08T19:48:43.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Nuquí recibió atención médica y humanitaria para su comunidad",
+      "medio": "Fuerza Aeroespacial Colombiana",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYVVsbEZwMXJhbG5jODIxRkJadGIxckJ5Z3hObXlwcENhWmpDcWdBam03NXpWbkVERG9pTElZc3JNV3NqcW81LVZFNUlzdzdLd2M5N2hNVFJXcHNsMEdJZUZ5UE9EWDZ0cXNlQXh5T0F4QjYwTExlclJtb3VPTk9pOHZLOUlpLWFKU3pjRlphbGpob2ZLc1U2YnB1WGU?oc=5",
+      "fecha": "2026-12-07T21:59:27.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Personería de Nuquí pide comisión urgente para cuatro comunidades",
+      "medio": "Noticias De Buenaventura, Colombia Y El Mundo",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaE5DUnlSWVJZbThKd2h3UkpvbGFsc212LVFfZUxXRzVjOFF3Qi1RczB3YXN5ZnVvYkhlOVBfQXNSMWJNVnRvZmJwaUFpTVVaek5zSHhKNlZOVC1KbWRiaFNwbllBUUctbmlrd3lXY0V1MC1EVURDNlotZGxreGtJNjg1SGZtVmhpczM1aDNMUE12SUlrMHd2TlJUVG45RUk?oc=5",
+      "fecha": "2026-12-05T11:15:41.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Personería de Nuquí pide intervención urgente para proteger a cuatro comunidades ante la erosión costera y las mareas altas",
+      "medio": "Chocó 7 días",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc09ZdWpJUWNVdEk3WTJlSVJuUmpxeXFOZ01kcW9RbUp5VElfTEIydHN2MXkyQzdGRTJqUlJMTG1RZ2Fqcl8wakhmMzQwaWlSdm1uM2t6RTJ6NjdHaDRuVENzeGRKY3doTndJQnFXRUFxenlHaG1kdjh2Mm1HdTJlb05yQkVJNmdTb0M2YXgtWTlkd1B6Tm50dXFXVy1oYTVCbDJlNzk1aVJTbTctR29Vel8yYzk0SXR0QlJOY0xPYlpkMkxRYnRjcnB1T2NQcWUyZFAxdGZTaG1kbjJkQnYxcw?oc=5",
+      "fecha": "2026-12-04T21:12:18.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "En Bahía Solano y Nuquí, se fortalece la seguridad en la navegación con la certificación de nuevos motoristas costaneros",
+      "medio": "Portal Marítimo Colombiano - Dimar",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0stLWVPSVJxOE5ud0FlSXVPb1JNTXl5MHFOODRRWTJLNXllU0pIcXZDTFp2RlphS0dwVVM1cnN0ZWlVYXFiLTF2SGczWElMa1IzdXAwRmRkcXFBZ3dzNjMyTTUtTTV2NU5vdHVRcXNpMGNNUzAzQUd4ZHlOTElLMVI0UGVwOUJSc1F4NncxNUFaLXltTVlvZzQ2WmFXazNMRkEtOTBjQzVuT1haTUo0dVVYaHRia0dHaHVLOHFVQQ?oc=5",
+      "fecha": "2026-12-04T14:02:20.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Universidad Autónoma de Occidente recibe el Sello ODS por su compromiso con la sostenibilidad y proyectos en Chocó",
+      "medio": "Pulzo",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObEJlRVdYUWdOeUxJeUx4RnNlaGE4WndkMWZzZk5PSHJTQ1ZaMUVGMFY0WlF2TVpGRW0yMmJOREZLZl9VYXNVQ3lEX0NuNHhFb1p0U1FmbWFtS1JCWXg3OThjRU9uQTY5alNjdGZ2ZkxBcDZtakhNTWV1S2JibnFfUzJvZ2d3Vm5uX0hLbEhMbHQ3Y1lFbi1HaXJlUXhKUmJaZnp0QmVUX2NFSWo5Wk9oOHlmek45aXZiSEFnUFFXWmtMMnfSAcgBQVVfeXFMTWJnbTdtTEx1ME43bWJNVWVVdUtydWtjdTdWNlFCdHVBbFpzWnBmN1lER0Nrd1QtdjlCU1lrempLZm5ubXdWczBZTi1Ba2VTdHhpRzJZY2ZfNTdQUzZjUlJ6S1N3Z0NMdnNyaG9fazV5S2ItRnk5Mnc1NGhJZGpfYWtmNTJJWEJNWU5PblExOVg0cTJvYUZQaG5IWlAzbFpDUWFJSG9POHJ0MmpvQUFkelkwVmpYQm9TT3dOdzd1bVFXZWtocU94N3g?oc=5",
+      "fecha": "2026-11-26T22:01:26.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Un Automóvil Chocó y Derribó Parte de una Barda en Vía Corta a Santa Ana en Puebla",
+      "medio": "N+",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTFVmbVBLWXJBWklVR2dlY0Vvc29SNnByTDBMeUF1aTFZZXdfd2VvZ2Q5eldxWGc1cWR3UEpQTkdZVVRwVHFmd1pBNzRLS18wUnZfME9peUZNX2ZLaVpmWmljTWU5S1piV2c3MXFUd2Y0N21LSFdqSVd1Nk0xRjdPTkNjdVZVby1hSlV0Y0lHdTdnTkh5ZFo3T2liUThRVlM4bVFKU0FYYTVKT0ZGMHZESEFlWVZINVpjVllTdU5BMUpzb1ZvYnNsNGJ3?oc=5",
+      "fecha": "2026-11-23T08:00:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Cinco municipios del Chocó unen esfuerzos por la pesca artesanal",
+      "medio": "Noticias De Buenaventura, Colombia Y El Mundo",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdEQ1eVkweTltd2JIeUJ2NVRaT0xfSHhKSXNTY1RfWGlIeExUR3JENlJ1TWxqUTZHM0JESUg3VkF3ZGlvRHlPUnNwR3kxdkZpQTlOZzQzWi1Sa2V6T0hmdXJNQWZCYUtRblA1M21KQ2IxckszMWM1T2dkYkRZVjJaVGxmX3NsTmQ0dlY4M0ItdF9DbVptWVVIMjNVdHFsQQ?oc=5",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Un conductor que se quedó dormido aceleró tras ser descubierto y chocó dos veces en Florida",
+      "medio": "Telemundo",
+      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLVd0YlhHMjhwcUswSG44QkNtVnZhZHRFVEl1dzVWYjhFZmhjVVRHMWZsUkdGZGlBSUc0eWloZDVDZTREZEN1TFRGcXhXNjc1Y2ttcnN6NkNyeThtTXQtVHJNTGFBYjdzdUdoMGZTS3VfM2x3MS1wOFpKTC10MTZjSWVrVUFtbnAxWm51QWZRSUZiVTRNUWk4dmxnTWVVNVN6TzlrbmNHajdqcnVhb243ZEI2VW9SbXhINTFzOEU5UlhySkpUeDdETjliVlI0Z0cxeWxidUwyNnVYN2ptQjJXazV4TG1RR0xkQ05uNHZZRFh0WW5QbXQzSlNxb3FZZHdGUUhtVUcxd194UlMxN1dIUVNzdVA5Vm5qdlVB?oc=5",
+      "fecha": "2026-11-17T08:00:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Un auto chocó contra un comercio y provocó una fuga de gas en barrio Centro",
+      "medio": "Telefe Córdoba",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNHNHRzNvaWt5MU1Da1QxSVFzRTNNdnNPZ3I0OG1WbXhiMVJLdUhKa19xaWtyRjNoaFBDY29DOXVWNDdYcXl1UFU4YU1LdmxkVkYxWUY4NWJtZWZkdGxLWlBIT1NremNzLVlQWjg3REJJcENjRGJKcG85X0pTamQ3SEZNdGlDMjE0aDl5TjVsc092SHJySFdDQ2JMMjJWYXhOUDBMUjZaSFc3NXBpQmg5QlBLTlpscExTZ1RXYi1MUlQ?oc=5",
+      "fecha": "2026-11-15T08:00:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Bahía Solano: crucero internacional con 197 pasajeros y 168 tripulantes visitó el Parque Nacional Natural Utría",
+      "medio": "Chocó 7 días",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbmFKYUUxT2ZIX1V6Z2NQbUNXdUp4OVBxdW9VRDJEYXZNVVpLWkdKSmlRTHpkTmQyajIxcjNjUGhSLW9palNDZE5kT3hfbWFEOFdqMlE1eHJ6UGFfeTVnNGk1d18xN3Rqb1pxcHlSX3ptelU4UjdzX0pCTDNYclZXWUpZc29YMG5XMDF5QjhkclFkeFladkJDVFl3QnpFeXE3dW1Id1ljNHZwTVkzQWY1MTBsdnNCNUdHOWF4N1VqTlJvY3dnc0REOHpDZzJrNUk?oc=5",
+      "fecha": "2026-11-14T08:00:00.000Z",
+      "auto": true
+    }
+  ]
 }
