@@ -1,0 +1,26 @@
+{
+  "name": "Nuquí para Latinos — Guía de supervivencia",
+  "short_name": "Nuquí Latinos",
+  "description": "App bilingüe para latinos recién llegados a Nuquí, Chocó, Pacífico colombiano: PEP Tutor en Medellín, Visa V y PPT, salario mínimo 2026, vuelos y lanchas, salud, sin cajeros, hablar del Pacífico, ballenas jorobadas, Parque Utría y Termales.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0A7D5A",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
