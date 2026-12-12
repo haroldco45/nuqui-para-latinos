@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-11T15:43:09.956Z",
-  "actualizado": "2026-12-11T15:43:09.956Z",
+  "revisado": "2026-12-12T08:09:28.157Z",
+  "actualizado": "2026-12-12T08:09:28.157Z",
   "noticias": [
     {
       "titulo": "La industria pesquera en el Chocó: riqueza del Pacífico colombiano",
@@ -59,10 +59,24 @@
       "auto": true
     },
     {
+      "titulo": "¡Qué espectáculo! Así captó un fotógrafo el momento en que una ballena jorobada salta del mar en el Chocó",
+      "medio": "Teleantioquia",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSmhadFdCZ2NMUjdaWVpjVnAwNlR2eW9ZYmZEcFZxUThZWm95a2VKOWtYOWp4c1dLTHE2MTRnQjM3UEkwZXZTNHZaOEJuQlpNVVpRNWxxdFZTTHJMNzlmdmNicXRUOTZGY2QzYWRhSG9zY3BFWS10YzV2cW9BcnpWUnhUTk1YdmlPai00ZThjMlBMRmFSWEZ3UDNybzJFRWM3WHpTUnliU2dXbllvX041dTdhcHNBTTNwTHdCZWdPakVsdzlENHZKTWhDZHQ1V1J3VU9GQ0lNU2Z3TzNqLXdyNGdIc3BiVVhJT1HSAfYBQVVfeXFMTml1Q3JITzkweVlJclF5a3kyQ01uT09BcHpUM0JyM1dqQ29vT1dtaWJfR3RNOEduUmNVOGZxZmphdTRrVVVIalo5TUZrSjQ4RTZmTTFXMDNjZmdhQ3lQaXdMcHl5UU9GWHNRX18yNVRlM2t4RlBscFlldjN1WVRLMkxES1JGOW1CRlpGWmpEb3NqWEQxRTdPN096Rnl3Z0x1T1h3SGVacy1WeGdnM0prLW1xbWI4UXQ2ekdqODRSMlktbmFhbkN1YV9oemNQVXNCMkRsbERicFZSUGZaSF9xa000R3JadU9pNElGcFlyUlp4UnpCWXhn?oc=5",
+      "fecha": "2026-11-28T15:00:00.000Z",
+      "auto": true
+    },
+    {
       "titulo": "Universidad Autónoma de Occidente recibe el Sello ODS por su compromiso con la sostenibilidad y proyectos en Chocó",
       "medio": "Pulzo",
       "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObEJlRVdYUWdOeUxJeUx4RnNlaGE4WndkMWZzZk5PSHJTQ1ZaMUVGMFY0WlF2TVpGRW0yMmJOREZLZl9VYXNVQ3lEX0NuNHhFb1p0U1FmbWFtS1JCWXg3OThjRU9uQTY5alNjdGZ2ZkxBcDZtakhNTWV1S2JibnFfUzJvZ2d3Vm5uX0hLbEhMbHQ3Y1lFbi1HaXJlUXhKUmJaZnp0QmVUX2NFSWo5Wk9oOHlmek45aXZiSEFnUFFXWmtMMnfSAcgBQVVfeXFMTWJnbTdtTEx1ME43bWJNVWVVdUtydWtjdTdWNlFCdHVBbFpzWnBmN1lER0Nrd1QtdjlCU1lrempLZm5ubXdWczBZTi1Ba2VTdHhpRzJZY2ZfNTdQUzZjUlJ6S1N3Z0NMdnNyaG9fazV5S2ItRnk5Mnc1NGhJZGpfYWtmNTJJWEJNWU5PblExOVg0cTJvYUZQaG5IWlAzbFpDUWFJSG9POHJ0MmpvQUFkelkwVmpYQm9TT3dOdzd1bVFXZWtocU94N3g?oc=5",
       "fecha": "2026-11-26T22:01:26.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La fábrica de chocolate y bombones en un pueblo de Cuenca que se puede visitar sábados, domingos y festivos",
+      "medio": "El Español",
+      "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMnhOUWFzUk1KamxWRWo1QmtWQVZsWFA4elZQQkV2bzRIWFI3R0tLaTRSd1BrX0IzVlFIU0hicmRSUnQ3bTNuSXl1c3YzOGx2MkVCMjAxWUxyWUU1Wl9kaGw0dlVCWkczdHpIQ00zVkhRS29maGd5QmVNdkF6NGFESy1TcW4zRFBGM3FYbmppMmRmekk1TVRCbzFWS3VwOUFyRXZZaFNRcDEwaFhXM3VsZlpxRlZ0bU5FRWtDbFJNUmNKZE5RZ1VqN0RsMjdTVGJZeUF3WDRtZEllYkJtQ1BPNVBUd19ndkxGODJxUU9ISGY5VkhrYlNIVXhyT0lwazdRMUVrV29IdVR5Mmtw0gGSAkFVX3lxTE5PWENmU0lhV01iWkktZzYwMDhwcmxSRmlycDZOdk1yTWFfOFp5U0Q2QzEtMUdVbjJaN25fUUxTeXR1eW9iRXhVZEpFb3FSMFo1Q1ByZXpQMzBjUzFEaTZlQ0lqMkpsOW9mSTg4TXRsZWVVT2JXRGZoWHFXT3VPS3RmTkJyYUtRUDFCQ2lneW9lUmhjR0wxaFZvUEtjQU5wVm5BNVVfTzd2QjQtLWl6V01adlFTdnNLSlcxbzUwemxkY1g3N0tEVlQxTk9CZS0wWGE1UGZoR1g1RGUzLS1jaS1NUURvZGlIeW10RlVvQ0pWUlFBUURLQm44MXlmd2FLZlBneGh4M1dWOWk4cnA2MFFzUlE?oc=5",
+      "fecha": "2026-11-25T08:00:00.000Z",
       "auto": true
     },
     {
